@@ -34,7 +34,3 @@ iOS: Open the project in Xcode and run the iOS target.
 
 This project was created for learning and demonstrating Compose
 Multiplatform and Kotlin Multiplatform development.
-
-## Author
-
-André Yuri Senior Android Engineer Brazil
